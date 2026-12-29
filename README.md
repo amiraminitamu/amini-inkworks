@@ -64,9 +64,10 @@ See [production notes](docs/production.md) and the [source scan inventory](sourc
 
 ## Legal cautions and responsible use
 
-Amini Hand reproduces characteristics of an identifiable person's handwriting. **Text rendered with this font is digitally typeset, not evidence that Amir Amini or anyone else personally wrote, signed, approved, or authenticated the text.**
+Amini Hand reproduces characteristics of Amir Amini's own handwriting. **You may not use this font to impersonate Amir Amini, forge or simulate his signature with deceptive intent, falsely attribute correspondence to him, or misrepresent his identity, consent, authorization, approval, or statements.** Text rendered with this font is digitally typeset, not evidence that Amir Amini or anyone else personally wrote, signed, approved, or authenticated the text. The publication and licensing of this font do not constitute permission to impersonate Amir Amini or act on his behalf.
 
-- Do not misrepresent digitally generated text as authentic handwritten correspondence, signatures, consent, or authorization. Avoid using the font for impersonation, forgery, falsification of records, or other deceptive conduct.
+- Do not use the font to fabricate letters, academic documents, legal or financial records, signed agreements, or other material purportedly written, signed, or authorized by Amir Amini, without his explicit permission.
+- Any unauthorized impersonation, forgery, falsification, fraud, or misleading attribution is expressly disavowed. Users are responsible for their own conduct and any consequences under applicable law.
 - Do not imply that the author, OpenAI, or any other person or organization endorses or is affiliated with a document simply because this typeface is used.
 - Users are responsible for ensuring that their use complies with applicable laws and that they have any necessary permissions for the content and context in which the font is used.
 - The font software and production code are provided **as is**, subject to the warranty disclaimers and limitations of liability in their respective licenses and applicable law. No guarantee is made regarding fitness for any particular purpose, compatibility, or authenticity verification.
