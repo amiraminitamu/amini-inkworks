@@ -64,7 +64,7 @@ See [production notes](docs/production.md) and the [source scan inventory](sourc
 
 ## Legal cautions and responsible use
 
-Amini Hand reproduces characteristics of Amir Amini's own handwriting. **You may not use this font to impersonate Amir Amini, forge or simulate his signature with deceptive intent, falsely attribute correspondence to him, or misrepresent his identity, consent, authorization, approval, or statements.** Text rendered with this font is digitally typeset, not evidence that Amir Amini or anyone else personally wrote, signed, approved, or authenticated the text. The publication and licensing of this font do not constitute permission to impersonate Amir Amini or act on his behalf.
+Amini Hand reproduces characteristics of Amirhosein Amini's own handwriting. **You may not use this font to impersonate Amir Amini, forge or simulate his signature with deceptive intent, falsely attribute correspondence to him, or misrepresent his identity, consent, authorization, approval, or statements.** Text rendered with this font is digitally typeset, not evidence that Amir Amini or anyone else personally wrote, signed, approved, or authenticated the text. The publication and licensing of this font do not constitute permission to impersonate Amir Amini or act on his behalf.
 
 - Do not use the font to fabricate letters, academic documents, legal or financial records, signed agreements, or other material purportedly written, signed, or authorized by Amir Amini, without his explicit permission.
 - Any unauthorized impersonation, forgery, falsification, fraud, or misleading attribution is expressly disavowed. Users are responsible for their own conduct and any consequences under applicable law.
