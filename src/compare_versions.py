@@ -3,7 +3,7 @@ from PIL import Image,ImageDraw,ImageFont,features
 from fontTools.ttLib import TTFont
 from pathlib import Path
 ui=os.environ.get('AMINI_UI_FONT', '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
-def f(n,size):return ImageFont.truetype('output/Amini-Hand'+n+'.ttf',size)
+def f(n,size):return ImageFont.truetype('output/Amini-Hand'+n+'-Personal.ttf',size)
 test=["It's, it’s, that's, isn’t, don't, won’t, we've.","I'm Amir. It's a beautiful day!","Hello! My name's Amir. Let's go.","The quick brown fox jumps over the lazy dog.","I'm writing the letter with all the words in it.","The beauty of life lies in the little things we often forget."]
 im=Image.new('RGB',(2400,1500),'white');d=ImageDraw.Draw(im)
 for i,s in enumerate(test):

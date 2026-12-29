@@ -27,14 +27,14 @@ tests=[
 im=Image.new('RGB',(2200,2+len(tests)*98),'white');d=ImageDraw.Draw(im)
 for j,(t,fs) in enumerate(tests):
  for i,ext in enumerate(['ttf','otf']):
-  font=ImageFont.truetype(f'output/Amini-Hand-V2.{ext}',46)
+  font=ImageFont.truetype(f'output/Amini-Hand-V2-Personal.{ext}',46)
   d.text((12+1100*i,4+j*98),ext+(' '+','.join(fs) if fs else ''),font=ImageFont.truetype(ui,14),fill='gray')
   d.text((12+1100*i,22+j*98),t,font=font,fill='black',features=fs)
   if j==0:
    print(ext,'its width',font.getlength("it's"),'features disabled',font.getlength("it's",features=['-kern']))
 im.save('work/v2-qa.png')
 for ext in ['ttf','otf']:
- f=TTFont(f'output/Amini-Hand-V2.{ext}')
+ f=TTFont(f'output/Amini-Hand-V2-Personal.{ext}')
  c=f.getBestCmap()
  print(ext,'missing ASCII',[s for s in string.printable[:95] if ord(s) not in c])
  print('GSUB features:',[x.FeatureTag for x in f['GSUB'].table.FeatureList.FeatureRecord])

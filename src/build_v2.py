@@ -602,8 +602,8 @@ for k in range(0,len(prof),24):
 fea+='} kern;\n'
 print('Kerning pairs:',len(pairs),'glyphs:',len(order),'Unicode coverage:',len(cmap))
 # The font builds independently of version 1, allowing the two to be compared.
-family='Amini Hand V2';version='Version 2.000'
-nameStrings={'familyName':family,'styleName':'Regular','uniqueFontIdentifier':'AminiHandV2-Regular-2.000','fullName':family+' Regular','psName':'AminiHandV2-Regular','version':version,'designer':'Amir Amini','description':'Refined personal handwriting typeface; direct vector outlines with optical kerning and contextual allographs.'}
+family='Amini Hand V2 Personal';version='Version 2.100'
+nameStrings={'familyName':family,'styleName':'Regular','uniqueFontIdentifier':'AminiHandV2Personal-Regular-2.100','fullName':family+' Regular','psName':'AminiHandV2Personal-Regular','version':version,'designer':'Amir Amini','description':'Refined personal handwriting typeface; direct vector outlines with optical kerning and contextual allographs.'}
 def draw(pen,paths):
     for p in paths:
         pts=[tuple(map(int,np.round(v))) for v in p]
@@ -615,14 +615,14 @@ def draw(pen,paths):
         pen.closePath()
     return pen
 nameStrings.update({
-    'copyright':'Copyright 2026 Amir Amini',
-    'licenseDescription':'This Font Software is licensed under the SIL Open Font License, Version 1.1.',
-    'licenseInfoURL':'https://openfontlicense.org/',
+    'copyright':'Copyright 2026 Amirhosein Amini (Amir Amini). All rights reserved except as expressly licensed.',
+    'licenseDescription':'Amini Hand Proprietary Personal Use License (AHPUL) 1.0. Private, noncommercial personal use only. All other use requires prior written permission from Amirhosein Amini.',
+    'licenseInfoURL':'https://github.com/amiraminitamu/amini-inkworks/blob/main/LICENSE',
     'designerURL':'https://github.com/amiraminitamu/amini-inkworks',
 })
 def build(is_ttf):
     fb=FontBuilder(1000,isTTF=is_ttf)
-    fb.font['head'].fontRevision=2.0
+    fb.font['head'].fontRevision=2.1
     fb.setupGlyphOrder(order);fb.setupCharacterMap(cmap)
     if is_ttf:
         glyphs={n:draw(TTGlyphPen(None),contours[n]).glyph() for n in order}
@@ -633,7 +633,7 @@ def build(is_ttf):
                 metrics[n]=(metrics[n][0],g.xMin)
     else:
         glyphs={n:draw(T2CharStringPen(metrics[n][0],None),contours[n]).getCharString() for n in order}
-        fb.setupCFF('AminiHandV2-Regular',{'FullName':family+' Regular','FamilyName':family,'Weight':'Regular'},glyphs,{})
+        fb.setupCFF('AminiHandV2Personal-Regular',{'FullName':family+' Regular','FamilyName':family,'Weight':'Regular'},glyphs,{})
     fb.setupHorizontalMetrics(metrics)
     fb.setupHorizontalHeader(ascent=1060,descent=-390,lineGap=65)
     fb.setupNameTable(nameStrings)
@@ -641,7 +641,7 @@ def build(is_ttf):
     fb.setupPost(keepGlyphNames=True)
     addOpenTypeFeaturesFromString(fb.font,fea)
     ext='ttf' if is_ttf else 'otf'
-    fb.save(f'output/Amini-Hand-V2.{ext}')
-    t=TTFont(f'output/Amini-Hand-V2.{ext}')
+    fb.save(f'output/Amini-Hand-V2-Personal.{ext}')
+    t=TTFont(f'output/Amini-Hand-V2-Personal.{ext}')
     print(ext,len(t.getBestCmap()),len(t.getGlyphOrder()),list(t.keys()))
 build(True);build(False)

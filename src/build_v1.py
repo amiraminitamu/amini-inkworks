@@ -293,24 +293,24 @@ for p,k in pairs.items():
     for g in bs: fea+=f'pos {a} {g} {k};\n'
 fea+='} kern;\n'
 
-family='Amini Hand';version='Version 1.000'
-nameStrings={'familyName':family,'styleName':'Regular','uniqueFontIdentifier':'AminiHand-Regular-1.000','fullName':family+' Regular','psName':'AminiHand-Regular','version':version,'designer':'Amir Amini','description':'Personal handwriting font directly traced from handwriting samples by Amir Amini.'}
+family='Amini Hand Personal';version='Version 1.100'
+nameStrings={'familyName':family,'styleName':'Regular','uniqueFontIdentifier':'AminiHandPersonal-Regular-1.100','fullName':family+' Regular','psName':'AminiHandPersonal-Regular','version':version,'designer':'Amir Amini','description':'Personal handwriting font directly traced from handwriting samples by Amir Amini.'}
 nameStrings.update({
-    'copyright':'Copyright 2026 Amir Amini',
-    'licenseDescription':'This Font Software is licensed under the SIL Open Font License, Version 1.1.',
-    'licenseInfoURL':'https://openfontlicense.org/',
+    'copyright':'Copyright 2026 Amirhosein Amini (Amir Amini). All rights reserved except as expressly licensed.',
+    'licenseDescription':'Amini Hand Proprietary Personal Use License (AHPUL) 1.0. Private, noncommercial personal use only. All other use requires prior written permission from Amirhosein Amini.',
+    'licenseInfoURL':'https://github.com/amiraminitamu/amini-inkworks/blob/main/LICENSE',
     'designerURL':'https://github.com/amiraminitamu/amini-inkworks',
 })
 def build(is_ttf):
     fb=FontBuilder(1000,isTTF=is_ttf)
-    fb.font['head'].fontRevision=1.0
+    fb.font['head'].fontRevision=1.1
     fb.setupGlyphOrder(order);fb.setupCharacterMap(cmap)
     if is_ttf:
         glyphs={n:draw(TTGlyphPen(None),contours[n]).glyph() for n in order}
         fb.setupGlyf(glyphs)
     else:
         glyphs={n:draw(T2CharStringPen(metrics[n][0],None),contours[n]).getCharString() for n in order}
-        fb.setupCFF('AminiHand-Regular',{'FullName':family+' Regular','FamilyName':family,'Weight':'Regular'},glyphs,{})
+        fb.setupCFF('AminiHandPersonal-Regular',{'FullName':family+' Regular','FamilyName':family,'Weight':'Regular'},glyphs,{})
     fb.setupHorizontalMetrics(metrics)
     fb.setupHorizontalHeader(ascent=1120,descent=-420,lineGap=60)
     fb.setupNameTable(nameStrings)
@@ -318,13 +318,13 @@ def build(is_ttf):
     fb.setupPost(keepGlyphNames=True)
     addOpenTypeFeaturesFromString(fb.font,fea)
     ext='ttf' if is_ttf else 'otf'
-    fb.save(f'output/Amini-Hand.{ext}')
-    t=TTFont(f'output/Amini-Hand.{ext}')
+    fb.save(f'output/Amini-Hand-Personal.{ext}')
+    t=TTFont(f'output/Amini-Hand-Personal.{ext}')
     print(ext,len(t.getBestCmap()),len(t.getGlyphOrder()),list(t.keys()))
 build(True);build(False)
 # Test both via the same rendering engine used for the specimen.
 for ext in ['ttf','otf']:
-    ft=ImageFont.truetype(f'output/Amini-Hand.{ext}',60)
+    ft=ImageFont.truetype(f'output/Amini-Hand-Personal.{ext}',60)
     for s in ['The quick brown fox jumps over the lazy dog.','Hello from Texas!','αβγδεζηθικλμνξοπρστυφχψω','0123456789','ℏ∂∇∞∫∑√±≈≠']:
         assert ft.getlength(s)>0
 # A typographic specimen, rendered using the actual installed-font data, with no personal addresses.
@@ -332,7 +332,7 @@ W,H=1600,1760
 im=Image.new('RGB',(W,H),'#fdfbf6');d=ImageDraw.Draw(im)
 ui=os.environ.get('AMINI_UI_FONT', '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
 def u(size):return ImageFont.truetype(ui,size)
-def f(size):return ImageFont.truetype('output/Amini-Hand.ttf',size)
+def f(size):return ImageFont.truetype('output/Amini-Hand-Personal.ttf',size)
 def label(s,y):d.text((92,y),s,font=u(21),fill='#8c7d6c')
 def hand(s,y,size=75,color='#22243b'):d.text((88,y),s,font=f(size),fill=color,features=['liga','calt'])
 d.text((88,70),'TYPE SPECIMEN  /  AMIR AMINI',font=u(23),fill='#766a60')
@@ -354,5 +354,5 @@ hand('αβγδεζηθικλμνξοπρστυφχψω',1232,68)
 hand('ℏ   ∂   ∇   ∞   ∫   ∑   √   ±   ≈   ≠',1332,85)
 label('CONTEXTUAL ALTERNATES & LIGATURES',1495)
 hand('the  all  of  we   little  letter  writing',1520,66)
-d.text((92,1700),'Version 1.0  •  Traced from original handwriting samples',font=u(20),fill='#766a60')
+d.text((92,1700),'Version 1.1 Personal  •  Private personal use only',font=u(20),fill='#766a60')
 im.save('output/Amini-Hand-Specimen.png')

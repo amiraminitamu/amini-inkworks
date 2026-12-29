@@ -13,10 +13,10 @@
 - Source-authentic letters and ligatures are traced from the supplied pages. Several additional alternates are deliberately small geometric variations. Some extended characters (including Greek capitals, diacritics, superscripts, subscripts and additional operators) are assembled from the original handwritten strokes.
 - The font is intended for editable text and lightweight scientific notation, not full mathematical typesetting: there is no OpenType MATH table.
 - Contextual alternates, ligatures and automatic fractions depend on the application's shaping and OpenType-feature support.
-- The public release files retain the original font geometry and layout tables. Copyright and SIL OFL license metadata have been added to the name table.
+- The Personal editions retain the original font geometry and layout tables. Their name tables identify the owner, proprietary personal-use license, distinct family names, and new version numbers (1.100 and 2.100). Earlier valid licenses remain in effect.
 - The generated TTF and OTF versions use the same shaping logic; implementation-specific rendering differences are possible.
 
-## Modifying the font
+## Modifying the font (with prior written permission)
 
 Edit the bounding-box maps at the top of the versioned build scripts to replace or add actual source glyphs. The spec entries track a reference page width, source rectangle, target height, and baseline offset. The masks, contours, metrics, and cmap carry the result through the production pipeline. V2 builds its OpenType features and kerning dictionary before compiling its two output formats.
 

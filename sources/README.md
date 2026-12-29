@@ -1,6 +1,6 @@
 # Handwriting sources
 
-The five grayscale raster inputs are derived from original pen-on-paper scans of Amir Amini's handwriting, recorded in December 2026.
+The five grayscale raster inputs are derived from original pen-on-paper scans of Amirhosein Amini's handwriting, recorded in December 2026.
 
 | File | Content |
 | --- | --- |
@@ -14,4 +14,4 @@ The original raster dimensions are retained to preserve the build scripts' extra
 
 The production scripts use these PNGs directly. No external assets, OCR service or proprietary font is required to rebuild the font outlines.
 
-The handwriting sources are part of the Font Software licensed under [SIL OFL 1.1](../OFL.txt).
+The handwriting source artwork in the current proprietary distribution is governed by [AHPUL 1.0](../LICENSE). Reuse, extraction, modification, redistribution, or other non-permitted use requires the owner’s prior written permission. Earlier valid licenses are not revoked.

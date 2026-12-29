@@ -14,14 +14,25 @@ This is an independent project developed with an OpenAI model; it is not an offi
 
 ![Amini Hand V2 specimen including original-versus-refined spacing, handwriting samples, and scientific notation](specimens/Amini-Hand-V2-Specimen.png)
 
+## License at a glance
+
+**Proprietary — private personal use only.** The current Personal editions are distributed under the [Amini Hand Proprietary Personal Use License (AHPUL) 1.0](LICENSE), written for Amirhosein Amini (Amir Amini). All other uses require his express prior written permission. Do not download or use the proprietary editions unless you accept these terms.
+
+- Permitted: private, noncommercial personal notes, diaries and personal correspondence.
+- Prior permission required: any commercial, professional, institutional or public use; journal articles, preprints, dissertations, posters, presentations, books, public websites, social media, and other published materials, even when unpaid.
+- No redistribution of the proprietary font files or handwriting sources, sublicensing, public embedding, modification, or use to train another font without prior written permission.
+- Never use the font to impersonate Amirhosein Amini, forge his signature, falsely attribute documents to him or misrepresent his authorization.
+
+This is a proprietary release, **not an open-source or open-font release**. Permission requests may be directed to the repository owner through his [GitHub profile](https://github.com/amiraminitamu).
+
 ## Download
 
 | Edition | TrueType | OpenType |
 | --- | --- | --- |
-| **Amini Hand V2 (recommended)** | [TTF](fonts/v2/Amini-Hand-V2.ttf) | [OTF](fonts/v2/Amini-Hand-V2.otf) |
-| Amini Hand V1 | [TTF](fonts/v1/Amini-Hand.ttf) | [OTF](fonts/v1/Amini-Hand.otf) |
+| **Amini Hand V2.1 Personal (recommended)** | [TTF](fonts/v2/Amini-Hand-V2-Personal.ttf) | [OTF](fonts/v2/Amini-Hand-V2-Personal.otf) |
+| Amini Hand V1.1 Personal | [TTF](fonts/v1/Amini-Hand-Personal.ttf) | [OTF](fonts/v1/Amini-Hand-Personal.otf) |
 
-Open the font file and select **Install** on Windows or macOS. Install either TTF or OTF, not both for the same edition. The two editions have distinct font family names and can coexist.
+Open the font file and select **Install** on Windows or macOS. Install either TTF or OTF, not both for the same edition. The two Personal editions have distinct font family names and can coexist with each other and the earlier releases. The new version numbers identify the proprietary distribution, not changes to glyph shapes or typography.
 
 ## Why V2?
 
@@ -45,6 +56,8 @@ The advanced features work in applications with appropriate OpenType shaping sup
 
 ## Rebuild from source
 
+The production code is published separately under MIT. The included handwriting source artwork, resulting proprietary font binaries, and specimens are governed by AHPUL 1.0. Rebuilding or modifying the proprietary Font Materials requires the owner’s prior written permission. The instructions below are for authorized builds.
+
 The included lossless grayscale source scans are ready to use. Tested on Linux with Python 3.12.
 
     python -m venv .venv
@@ -64,19 +77,23 @@ See [production notes](docs/production.md) and the [source scan inventory](sourc
 
 ## Legal cautions and responsible use
 
-Amini Hand reproduces characteristics of Amirhosein Amini's own handwriting. **You may not use this font to impersonate Amir Amini, forge or simulate his signature with deceptive intent, falsely attribute correspondence to him, or misrepresent his identity, consent, authorization, approval, or statements.** Text rendered with this font is digitally typeset, not evidence that Amir Amini or anyone else personally wrote, signed, approved, or authenticated the text. The publication and licensing of this font do not constitute permission to impersonate Amir Amini or act on his behalf.
+Amini Hand reproduces characteristics of Amirhosein Amini's own handwriting. **You may not use this font to impersonate Amirhosein Amini, forge or simulate his signature with deceptive intent, falsely attribute correspondence to him, or misrepresent his identity, consent, authorization, approval, or statements.** Text rendered with this font is digitally typeset, not evidence that Amirhosein Amini or anyone else personally wrote, signed, approved, or authenticated the text. The publication and licensing of this font do not constitute permission to impersonate Amirhosein Amini or act on his behalf.
 
-- Do not use the font to fabricate letters, academic documents, legal or financial records, signed agreements, or other material purportedly written, signed, or authorized by Amir Amini, without his explicit permission.
+- Do not use the font to fabricate letters, academic documents, legal or financial records, signed agreements, or other material purportedly written, signed, or authorized by Amirhosein Amini, without his explicit permission.
 - Any unauthorized impersonation, forgery, falsification, fraud, or misleading attribution is expressly disavowed. Users are responsible for their own conduct and any consequences under applicable law.
 - Do not imply that the author, OpenAI, or any other person or organization endorses or is affiliated with a document simply because this typeface is used.
 - Users are responsible for ensuring that their use complies with applicable laws and that they have any necessary permissions for the content and context in which the font is used.
 - The font software and production code are provided **as is**, subject to the warranty disclaimers and limitations of liability in their respective licenses and applicable law. No guarantee is made regarding fitness for any particular purpose, compatibility, or authenticity verification.
 
-These cautions are responsible-use guidance and explanatory notices. They do not modify the SIL Open Font License or MIT License, impose additional license conditions, or restrict rights granted by either license. The actual license texts govern the licensed materials.
+These cautions form part of the permitted-use conditions for the current proprietary editions as set out in AHPUL 1.0. They do not cancel permissions validly granted under prior licenses or override the applicable law.
 
-## Licensing
+## Licensing and ownership
 
-- **Font software, outlines and handwriting source images:** [SIL Open Font License 1.1](OFL.txt).
-- **Python production code and build tooling:** [MIT License](LICENSE-MIT).
+- **Current proprietary font editions, outlines, handwriting source artwork and specimens:** [Amini Hand Proprietary Personal Use License (AHPUL) 1.0](LICENSE).
+- **Python production code and build tooling only:** [MIT License](LICENSE-MIT). The MIT license does not license the proprietary font materials.
 
-Copyright © 2026 Amir Amini. The font is based on his own handwriting.
+Copyright © 2026 Amirhosein Amini (Amir Amini). All rights reserved in the proprietary releases except as expressly granted in AHPUL 1.0.
+
+### Earlier releases
+
+Versions 1.0 and 2.0 were previously made available under SIL Open Font License 1.1. This change is prospective: lawful recipients of the earlier editions retain the rights granted by their existing licenses. The Personal editions (1.1 and 2.1) identify a separate proprietary distribution; they do not revoke the earlier licenses or create exclusivity over material already validly licensed under them. Hosting-platform terms and applicable law also remain in effect.

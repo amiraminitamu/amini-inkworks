@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1 Personal and 1.1 Personal — 2026-12-28
+
+- Issued distinct Personal editions under AHPUL 1.0, with prior written permission required for uses outside private, noncommercial personal use.
+- Updated font family names, PostScript names, copyright, license metadata and version identifiers in both binary formats and the production scripts.
+- Preserved glyph geometry, character coverage and OpenType layout from the preceding versions. Existing licenses for earlier editions remain valid.
+
 ## 2.0 — 2026-12-28
 
 - Refined apostrophe and punctuation spacing, optical kerning and glyph outlines.

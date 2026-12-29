@@ -10,7 +10,10 @@ def verify(path):
     table.ensureDecompiled()
     cmap = table.getBestCmap()
     assert all(i in cmap for i in range(32, 127)), f"Missing printable ASCII: {path}"
-    assert table["name"].getDebugName(13) and "SIL Open Font License" in table["name"].getDebugName(13)
+    assert table["name"].getDebugName(13) and "Amini Hand Proprietary Personal Use License (AHPUL) 1.0" in table["name"].getDebugName(13)
+    assert "Personal" in table["name"].getDebugName(1)
+    assert "Amirhosein Amini" in table["name"].getDebugName(0)
+    assert table["name"].getDebugName(14) == "https://github.com/amiraminitamu/amini-inkworks/blob/main/LICENSE"
     assert all(table["hmtx"][n][0] >= 0 for n in table.getGlyphOrder())
     face = ImageFont.truetype(str(path), 100)
     assert face.getlength("The quick brown fox jumps over the lazy dog.") > 0
