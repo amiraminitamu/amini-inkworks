@@ -4,6 +4,14 @@
 
 Amini Hand is a personal semi-cursive handwriting family designed from Amir Amini's own pen-and-paper samples. Its vector outlines keep the long ascenders, sweeping descenders, irregular letterforms, and natural variation of the original writing. The project includes both editions, original handwriting-derived raster sources, production code, and a reproducible OpenType build pipeline.
 
+## Creation and AI disclosure
+
+- **Original handwriting and creative direction:** Amir Amini.
+- **AI-assisted typeface development and implementation:** OpenAI **GPT-6.2 (ChatGPT)**, which processed the supplied handwriting scans, traced vector glyphs, implemented OpenType layout, built the font binaries, and performed rendering and validation tests.
+- Some alternate glyphs and extended symbols were constructed from the original handwriting strokes rather than independently handwritten. This is a digital typeface, not a record of the author's actual handwritten words.
+
+This is an independent project developed with an OpenAI model; it is not an official OpenAI product and does not imply sponsorship or endorsement by OpenAI.
+
 ![Amini Hand V2 specimen including original-versus-refined spacing, handwriting samples, and scientific notation](specimens/Amini-Hand-V2-Specimen.png)
 
 ## Download
@@ -53,6 +61,17 @@ To validate the shipped binaries without rebuilding:
     python tools/verify.py --directory fonts
 
 See [production notes](docs/production.md) and the [source scan inventory](sources/README.md).
+
+## Legal cautions and responsible use
+
+Amini Hand reproduces characteristics of an identifiable person's handwriting. **Text rendered with this font is digitally typeset, not evidence that Amir Amini or anyone else personally wrote, signed, approved, or authenticated the text.**
+
+- Do not misrepresent digitally generated text as authentic handwritten correspondence, signatures, consent, or authorization. Avoid using the font for impersonation, forgery, falsification of records, or other deceptive conduct.
+- Do not imply that the author, OpenAI, or any other person or organization endorses or is affiliated with a document simply because this typeface is used.
+- Users are responsible for ensuring that their use complies with applicable laws and that they have any necessary permissions for the content and context in which the font is used.
+- The font software and production code are provided **as is**, subject to the warranty disclaimers and limitations of liability in their respective licenses and applicable law. No guarantee is made regarding fitness for any particular purpose, compatibility, or authenticity verification.
+
+These cautions are responsible-use guidance and explanatory notices. They do not modify the SIL Open Font License or MIT License, impose additional license conditions, or restrict rights granted by either license. The actual license texts govern the licensed materials.
 
 ## Licensing
 
